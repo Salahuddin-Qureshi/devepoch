@@ -1,0 +1,130 @@
+/* DEVEPOCH Portfolio Page Styles */
+.devepoch-portfolio-page {
+  overflow-x: hidden;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Portfolio Hero Section */
+.devepoch-portfolio-hero {
+  background: linear-gradient(135deg, #4B0082 0%, #8A2BE2 100%);
+  color: white;
+  padding: 120px 0 80px;
+  text-align: center;
+  width: 100%;
+  margin: 0;
+}
+
+.devepoch-portfolio-hero-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.devepoch-portfolio-hero-subtitle {
+  font-size: 1.3rem;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Portfolio Content */
+.devepoch-portfolio-content {
+  background: #F9FAFB;
+}
+
+.devepoch-portfolio-filters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+.devepoch-portfolio-filter-btn {
+  background: white;
+  color: #4B0082;
+  border: 2px solid #4B0082;
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.devepoch-portfolio-filter-btn:hover {
+  background: #4B0082;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(75, 0, 130, 0.3);
+}
+
+.devepoch-portfolio-filter-btn-active {
+  background: #4B0082;
+  color: white;
+  box-shadow: 0 8px 20px rgba(75, 0, 130, 0.3);
+}
+
+.devepoch-portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .devepoch-portfolio-hero {
+    padding: 100px 0 60px;
+  }
+
+  .devepoch-portfolio-hero-title {
+    font-size: 2.5rem;
+  }
+
+  .devepoch-portfolio-hero-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .devepoch-portfolio-filters {
+    gap: 10px;
+    margin-bottom: 40px;
+  }
+
+  .devepoch-portfolio-filter-btn {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  .devepoch-portfolio-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .devepoch-portfolio-hero {
+    padding: 80px 0 50px;
+  }
+
+  .devepoch-portfolio-hero-title {
+    font-size: 2rem;
+  }
+
+  .devepoch-portfolio-hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .devepoch-portfolio-filters {
+    gap: 8px;
+    margin-bottom: 30px;
+  }
+
+  .devepoch-portfolio-filter-btn {
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+}

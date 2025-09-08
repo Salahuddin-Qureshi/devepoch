@@ -1,0 +1,246 @@
+/* DEVEPOCH Services Page Styles */
+.devepoch-services-page {
+  overflow-x: hidden;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Services Hero Section */
+.devepoch-services-hero {
+  background: linear-gradient(135deg, #4B0082 0%, #8A2BE2 100%);
+  color: white;
+  padding: 120px 0 80px;
+  text-align: center;
+  width: 100%;
+  margin: 0;
+}
+
+.devepoch-services-hero-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.devepoch-services-hero-subtitle {
+  font-size: 1.3rem;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Services Content */
+.devepoch-services-content {
+  background: #F9FAFB;
+}
+
+.devepoch-service-detail {
+  background: white;
+  border-radius: 20px;
+  margin-bottom: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(75, 0, 130, 0.1);
+  overflow: hidden;
+}
+
+.devepoch-service-detail-content {
+  padding: 40px;
+}
+
+.devepoch-service-detail-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.devepoch-service-detail-icon {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #4B0082, #8A2BE2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.devepoch-service-detail-info {
+  flex: 1;
+}
+
+.devepoch-service-detail-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1F2937;
+  margin-bottom: 12px;
+}
+
+.devepoch-service-detail-description {
+  color: #6B7280;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.devepoch-service-detail-stack {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.devepoch-service-stack-label {
+  font-weight: 600;
+  color: #4B0082;
+  font-size: 0.95rem;
+}
+
+.devepoch-service-stack-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.devepoch-service-stack-tag {
+  background: rgba(75, 0, 130, 0.1);
+  color: #4B0082;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border: 1px solid rgba(75, 0, 130, 0.2);
+}
+
+.devepoch-service-detail-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.devepoch-service-features-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1F2937;
+  margin-bottom: 20px;
+}
+
+.devepoch-service-features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.devepoch-service-feature-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  color: #4B5563;
+  font-size: 0.95rem;
+}
+
+.devepoch-service-feature-icon {
+  color: #10B981;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.devepoch-service-detail-cta {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid rgba(75, 0, 130, 0.1);
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .devepoch-services-hero {
+    padding: 100px 0 60px;
+  }
+
+  .devepoch-services-hero-title {
+    font-size: 2.5rem;
+  }
+
+  .devepoch-services-hero-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .devepoch-service-detail-content {
+    padding: 30px;
+  }
+
+  .devepoch-service-detail-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .devepoch-service-detail-icon {
+    width: 70px;
+    height: 70px;
+    font-size: 1.8rem;
+  }
+
+  .devepoch-service-detail-title {
+    font-size: 1.5rem;
+  }
+
+  .devepoch-service-detail-description {
+    font-size: 1rem;
+  }
+
+  .devepoch-service-detail-features {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .devepoch-service-detail-stack {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .devepoch-services-hero {
+    padding: 80px 0 50px;
+  }
+
+  .devepoch-services-hero-title {
+    font-size: 2rem;
+  }
+
+  .devepoch-services-hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .devepoch-service-detail-content {
+    padding: 25px;
+  }
+
+  .devepoch-service-detail-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 1.5rem;
+  }
+
+  .devepoch-service-detail-title {
+    font-size: 1.3rem;
+  }
+
+  .devepoch-service-detail-description {
+    font-size: 0.95rem;
+  }
+
+  .devepoch-service-features-title {
+    font-size: 1.1rem;
+  }
+
+  .devepoch-service-feature-item {
+    font-size: 0.9rem;
+  }
+}

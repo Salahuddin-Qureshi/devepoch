@@ -1,0 +1,286 @@
+/* DEVEPOCH About Page Styles */
+.devepoch-about-page {
+  overflow-x: hidden;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* About Hero Section */
+.devepoch-about-hero {
+  background: linear-gradient(135deg, #4B0082 0%, #8A2BE2 100%);
+  color: white;
+  padding: 120px 0 80px;
+  text-align: center;
+  width: 100%;
+  margin: 0;
+}
+
+.devepoch-about-hero-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.devepoch-about-hero-subtitle {
+  font-size: 1.3rem;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Who We Are Section */
+.devepoch-who-we-are {
+  background: white;
+}
+
+.devepoch-who-we-are-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.devepoch-who-we-are-text {
+  padding-right: 20px;
+}
+
+.devepoch-who-we-are-description {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #6B7280;
+  margin-top: 20px;
+}
+
+.devepoch-who-we-are-image {
+  display: flex;
+  justify-content: center;
+}
+
+.devepoch-about-image-placeholder {
+  width: 400px;
+  height: 300px;
+  background: linear-gradient(135deg, #F9FAFB, #E5E7EB);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgba(75, 0, 130, 0.1);
+}
+
+.devepoch-about-image-content {
+  text-align: center;
+  color: #4B0082;
+}
+
+.devepoch-about-image-icon {
+  font-size: 4rem;
+  margin-bottom: 16px;
+  opacity: 0.7;
+}
+
+.devepoch-about-image-content span {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+/* Mission & Vision Section */
+.devepoch-mission-vision {
+  background: #F9FAFB;
+}
+
+.devepoch-mission-vision-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.devepoch-mission-card,
+.devepoch-vision-card {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(75, 0, 130, 0.1);
+  transition: all 0.3s ease;
+}
+
+.devepoch-mission-card:hover,
+.devepoch-vision-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(75, 0, 130, 0.15);
+}
+
+.devepoch-mission-icon,
+.devepoch-vision-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 24px;
+  background: linear-gradient(135deg, #4B0082, #8A2BE2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2rem;
+}
+
+.devepoch-mission-title,
+.devepoch-vision-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1F2937;
+  margin-bottom: 16px;
+}
+
+.devepoch-mission-description,
+.devepoch-vision-description {
+  color: #6B7280;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+/* Why Choose Us Section */
+.devepoch-why-choose-us {
+  background: white;
+}
+
+.devepoch-why-choose-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.devepoch-why-choose-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(75, 0, 130, 0.1);
+  transition: all 0.3s ease;
+}
+
+.devepoch-why-choose-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(75, 0, 130, 0.15);
+}
+
+.devepoch-why-choose-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 20px;
+  background: linear-gradient(135deg, #4B0082, #8A2BE2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.8rem;
+}
+
+.devepoch-why-choose-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1F2937;
+  margin-bottom: 12px;
+}
+
+.devepoch-why-choose-description {
+  color: #6B7280;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .devepoch-about-hero {
+    padding: 100px 0 60px;
+  }
+
+  .devepoch-about-hero-title {
+    font-size: 2.5rem;
+  }
+
+  .devepoch-about-hero-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .devepoch-who-we-are-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .devepoch-who-we-are-text {
+    padding-right: 0;
+  }
+
+  .devepoch-about-image-placeholder {
+    width: 300px;
+    height: 250px;
+  }
+
+  .devepoch-mission-vision-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .devepoch-mission-card,
+  .devepoch-vision-card {
+    padding: 30px;
+  }
+
+  .devepoch-why-choose-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .devepoch-about-hero {
+    padding: 80px 0 50px;
+  }
+
+  .devepoch-about-hero-title {
+    font-size: 2rem;
+  }
+
+  .devepoch-about-hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .devepoch-about-image-placeholder {
+    width: 250px;
+    height: 200px;
+  }
+
+  .devepoch-about-image-icon {
+    font-size: 3rem;
+  }
+
+  .devepoch-mission-card,
+  .devepoch-vision-card {
+    padding: 25px;
+  }
+
+  .devepoch-mission-icon,
+  .devepoch-vision-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 1.5rem;
+  }
+
+  .devepoch-why-choose-card {
+    padding: 25px;
+  }
+
+  .devepoch-why-choose-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 1.5rem;
+  }
+}

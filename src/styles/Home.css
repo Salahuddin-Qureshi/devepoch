@@ -1,0 +1,149 @@
+/* DEVEPOCH Home Page Styles */
+.devepoch-home-page {
+  overflow-x: hidden;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Services Section */
+.devepoch-services-section {
+  background: #F9FAFB;
+}
+
+.devepoch-section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.devepoch-services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+/* Portfolio Section */
+.devepoch-portfolio-section {
+  background: white;
+}
+
+.devepoch-portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.devepoch-portfolio-cta {
+  text-align: center;
+}
+
+/* Testimonials Section */
+.devepoch-testimonials-section {
+  background: linear-gradient(135deg, #F9FAFB 0%, #E5E7EB 100%);
+}
+
+.devepoch-testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+/* CTA Section */
+.devepoch-cta-section {
+  background: linear-gradient(135deg, #4B0082 0%, #8A2BE2 100%);
+  color: white;
+  text-align: center;
+}
+
+.devepoch-cta-content {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.devepoch-cta-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.devepoch-cta-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+}
+
+.devepoch-cta-btn {
+  font-size: 18px;
+  padding: 16px 40px;
+  background: #FF6F61;
+  border: none;
+  color: white;
+}
+
+.devepoch-cta-btn:hover {
+  background: #e55a4e;
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(255, 111, 97, 0.4);
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .devepoch-services-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .devepoch-portfolio-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .devepoch-testimonials-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .devepoch-cta-title {
+    font-size: 2rem;
+  }
+
+  .devepoch-cta-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .devepoch-cta-btn {
+    font-size: 16px;
+    padding: 14px 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .devepoch-services-grid {
+    gap: 20px;
+  }
+
+  .devepoch-portfolio-grid {
+    gap: 20px;
+  }
+
+  .devepoch-testimonials-grid {
+    gap: 20px;
+  }
+
+  .devepoch-cta-title {
+    font-size: 1.8rem;
+  }
+
+  .devepoch-cta-subtitle {
+    font-size: 1rem;
+  }
+
+  .devepoch-cta-btn {
+    font-size: 15px;
+    padding: 12px 28px;
+  }
+}

@@ -1,0 +1,167 @@
+/* DEVEPOCH Portfolio Card Styles */
+.devepoch-portfolio-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(75, 0, 130, 0.1);
+}
+
+.devepoch-portfolio-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(75, 0, 130, 0.15);
+}
+
+.devepoch-portfolio-card-image {
+  position: relative;
+  height: 250px;
+  overflow: hidden;
+}
+
+.devepoch-portfolio-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.devepoch-portfolio-card:hover .devepoch-portfolio-card-img {
+  transform: scale(1.05);
+}
+
+.devepoch-portfolio-card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(75, 0, 130, 0.8), rgba(138, 43, 226, 0.8));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.devepoch-portfolio-card:hover .devepoch-portfolio-card-overlay {
+  opacity: 1;
+}
+
+.devepoch-portfolio-card-overlay-content {
+  text-align: center;
+}
+
+.devepoch-portfolio-card-view-btn {
+  background: white;
+  color: #4B0082;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.devepoch-portfolio-card-view-btn:hover {
+  background: #4B0082;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.devepoch-portfolio-card-content {
+  padding: 30px;
+}
+
+.devepoch-portfolio-card-category {
+  display: inline-block;
+  background: linear-gradient(135deg, #4B0082, #8A2BE2);
+  color: white;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.devepoch-portfolio-card-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #1F2937;
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+
+.devepoch-portfolio-card-description {
+  color: #6B7280;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+}
+
+.devepoch-portfolio-card-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.devepoch-portfolio-card-tech-tag {
+  background: rgba(75, 0, 130, 0.1);
+  color: #4B0082;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border: 1px solid rgba(75, 0, 130, 0.2);
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .devepoch-portfolio-card-image {
+    height: 200px;
+  }
+
+  .devepoch-portfolio-card-content {
+    padding: 25px;
+  }
+
+  .devepoch-portfolio-card-title {
+    font-size: 1.2rem;
+  }
+
+  .devepoch-portfolio-card-description {
+    font-size: 0.9rem;
+  }
+
+  .devepoch-portfolio-card-view-btn {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .devepoch-portfolio-card-image {
+    height: 180px;
+  }
+
+  .devepoch-portfolio-card-content {
+    padding: 20px;
+  }
+
+  .devepoch-portfolio-card-title {
+    font-size: 1.1rem;
+  }
+
+  .devepoch-portfolio-card-description {
+    font-size: 0.85rem;
+  }
+
+  .devepoch-portfolio-card-tech-tag {
+    font-size: 0.75rem;
+    padding: 3px 10px;
+  }
+}

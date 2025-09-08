@@ -1,0 +1,262 @@
+/* DEVEPOCH Careers Page Styles */
+.devepoch-careers-page {
+  overflow-x: hidden;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Careers Hero Section */
+.devepoch-careers-hero {
+  background: linear-gradient(135deg, #4B0082 0%, #8A2BE2 100%);
+  color: white;
+  padding: 120px 0 80px;
+  text-align: center;
+  width: 100%;
+  margin: 0;
+}
+
+.devepoch-careers-hero-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.devepoch-careers-hero-subtitle {
+  font-size: 1.3rem;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Careers Content */
+.devepoch-careers-content {
+  background: #F9FAFB;
+}
+
+.devepoch-careers-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+/* Perks Section */
+.devepoch-careers-perks {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(75, 0, 130, 0.1);
+}
+
+.devepoch-careers-section-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1F2937;
+  margin-bottom: 16px;
+}
+
+.devepoch-careers-section-subtitle {
+  color: #6B7280;
+  line-height: 1.6;
+  margin-bottom: 40px;
+  font-size: 1rem;
+}
+
+.devepoch-careers-perks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.devepoch-careers-perk {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.devepoch-careers-perk-icon {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #4B0082, #8A2BE2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.devepoch-careers-perk-content {
+  flex: 1;
+}
+
+.devepoch-careers-perk-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1F2937;
+  margin-bottom: 8px;
+}
+
+.devepoch-careers-perk-description {
+  color: #6B7280;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+/* No Roles Section */
+.devepoch-careers-no-roles {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(75, 0, 130, 0.1);
+  text-align: center;
+}
+
+.devepoch-careers-no-roles-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.devepoch-careers-no-roles-icon {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #4B0082, #8A2BE2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.devepoch-careers-no-roles-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1F2937;
+  margin-bottom: 20px;
+}
+
+.devepoch-careers-no-roles-description {
+  color: #6B7280;
+  line-height: 1.6;
+  margin-bottom: 40px;
+  font-size: 1rem;
+}
+
+.devepoch-careers-contact-info {
+  margin-bottom: 30px;
+}
+
+.devepoch-careers-contact-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1F2937;
+  margin-bottom: 10px;
+}
+
+.devepoch-careers-email {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #4B0082;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.devepoch-careers-email:hover {
+  color: #8A2BE2;
+}
+
+.devepoch-careers-cta {
+  margin-top: 20px;
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .devepoch-careers-hero {
+    padding: 100px 0 60px;
+  }
+
+  .devepoch-careers-hero-title {
+    font-size: 2.5rem;
+  }
+
+  .devepoch-careers-hero-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .devepoch-careers-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .devepoch-careers-perks,
+  .devepoch-careers-no-roles {
+    padding: 30px;
+  }
+
+  .devepoch-careers-perk {
+    gap: 15px;
+  }
+
+  .devepoch-careers-perk-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 1.3rem;
+  }
+
+  .devepoch-careers-no-roles-icon {
+    width: 70px;
+    height: 70px;
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .devepoch-careers-hero {
+    padding: 80px 0 50px;
+  }
+
+  .devepoch-careers-hero-title {
+    font-size: 2rem;
+  }
+
+  .devepoch-careers-hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .devepoch-careers-perks,
+  .devepoch-careers-no-roles {
+    padding: 25px;
+  }
+
+  .devepoch-careers-section-title,
+  .devepoch-careers-no-roles-title {
+    font-size: 1.5rem;
+  }
+
+  .devepoch-careers-perk {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .devepoch-careers-perk-icon {
+    width: 45px;
+    height: 45px;
+    font-size: 1.2rem;
+  }
+
+  .devepoch-careers-no-roles-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 1.5rem;
+  }
+}
